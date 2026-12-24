@@ -29,17 +29,19 @@
 		"scope": "markdown",
 		"prefix": "pre-info",
 		"body": [
-			"**Objective:** ",
+			"🎯 **Objective:** ${1:what is the goal of this section?}",
 			"",
-			"**Codes:** ",
+			//"**Codes:** ", // NOTE: decided that this was not necessary as it would refer to external code pages that are used, when is N/A for my Jupyter nb right now
+			//"",
+			"🏹 **Approach:** ${2:what steps did you take in your approach? provide reasoning}",
 			"",
-			"**Approach:** ",
+			"🔎 **QC:** ${3:how was the quality & integrity of this code verified?}",
 			"",
-			"**QC:** ",
+			"📩 **Input files:** ${4:list the external files used in this section}",
 			"",
-			"**Input files:** ",
+			"🔗 **References/ Sources:** ${5:links (local or web) to papers, documentation, etc. used as a reference}",
 			"",
-			"**References/ Sources:** "
+			"🐣 **Expected Output:** ${6:what output/ types of output are expected?}"
 		],
 		"description": "Insert narrative coding section before the code input."
 	},
@@ -47,12 +49,20 @@
 		"scope": "markdown",
 		"prefix": "post-info",
 		"body": [
-			"**Interpretation:** ",
+			"⚗️ **Interpretation:** ${1:what is your interpretation of the output(s)?}",
 			"",
-			"**Captions:** ",
-			"",
-			"**Output:** "
+			"🖼️ **Captions:** ${2:how should this output be captioned?}"
 		],
 		"description": "Insert narrative coding section after the code output."
+	},
+	"python section header":{
+		"scope": "python",
+		"prefix": "py-header",
+		"body": "#__ $1 __#"
+	},
+	"note to self":{
+		"scope": "markdown",
+		"prefix": "md-note",
+		"body": "> ${CURRENT_YEAR}-${CURRENT_MONTH}-${CURRENT_DATE} 💭 $1"
 	}
 }
